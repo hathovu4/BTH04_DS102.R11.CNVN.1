@@ -19,7 +19,7 @@ if __name__ == "__main__":
             label = folder
             for img_file in os.listdir(os.path.join(BASE_DIR, split, folder)):
                 img = cv.imread(os.path.join(BASE_DIR, split, folder, img_file), cv.IMREAD_GRAYSCALE)
-                img = cv.resize(img, (64, 64), interpolation=cv.INTER_NEAREST_EXACT)
+                img = cv.resize(img, (512, 512), interpolation=cv.INTER_NEAREST_EXACT)
                 img = img.reshape(-1)
                 images.append(img)
                 labels.append(LABEL[label])
